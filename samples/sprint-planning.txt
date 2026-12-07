@@ -1,0 +1,21 @@
+Sprint Planning — Project Atlas (fictional transcript)
+Date: Monday, 9 June 2026
+Attendees: Sarah (Product Manager), Ahmed (Backend Engineer), Priya (Frontend Engineer), Tom (Designer)
+
+Sarah: Good morning everyone, let's plan sprint 14 for Project Atlas. The main goal this sprint is to ship the new dashboard and fix the reporting export bug that customers reported last week.
+Ahmed: The export bug is in the CSV generator. It breaks when a report has more than ten thousand rows, and the file comes out truncated.
+Priya: I looked at the dashboard mockups with Tom yesterday. The charts are ready to build, but we still need the final colour palette from the brand team.
+Tom: I'll send the final palette to Priya by Wednesday. The layout itself is approved, so frontend work is not blocked.
+Sarah: Great. We decided to prioritise the dashboard over the mobile notifications feature this sprint, because three enterprise customers asked for the dashboard first.
+Ahmed: Agreed. Mobile notifications can wait until sprint 15.
+Priya: The dashboard needs the new analytics API. Ahmed, is that endpoint ready?
+Ahmed: The endpoint is ready, but the response time is slow, around two seconds. I will optimise the database query by Thursday so the dashboard loads fast.
+Sarah: We also agreed to freeze new feature requests after Wednesday so the team can focus on testing.
+Tom: The onboarding flow redesign was approved by the client last week, so we can include the new welcome screen in this sprint as well.
+Priya: I will build the dashboard charts and the welcome screen by Friday.
+Ahmed: I will fix the CSV export bug by Friday as well, and add a test that covers reports over ten thousand rows.
+Sarah: Action: Ahmed will share the API performance numbers in the team channel by Thursday.
+Tom: One open question — should the dashboard be visible to all users on day one, or should we roll it out gradually to ten percent of users first?
+Sarah: Good question. We have not decided the rollout plan yet, and we need input from the support team before we choose.
+Priya: Also, do we know if the brand team will deliver the palette on time? If it slips, the charts will use the old colours for now.
+Sarah: Let's wrap up. TODO: Sarah will confirm the rollout plan with the support team by Monday next week.

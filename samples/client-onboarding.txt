@@ -1,0 +1,21 @@
+Client Onboarding Call — BrightPath Retail (fictional transcript)
+Date: Tuesday, 10 June 2026
+Attendees: Maya (Account Manager, Northwind Software), Daniel (Operations Director, BrightPath Retail), Lena (IT Lead, BrightPath Retail)
+
+Maya: Thanks for joining, Daniel and Lena. The goal today is to agree on the onboarding plan for BrightPath Retail and confirm the go-live date for the inventory system.
+Daniel: Our current stock counts are done in spreadsheets, and we lose track of items across our four stores. We need the new system live before the autumn sale in September.
+Lena: Our stores run on a mix of old barcode scanners. Two of the four stores have scanners from 2019 that may not work with the new system.
+Maya: We decided to run a two-week pilot in the Leeds store first, then roll out to the other three stores. That way we catch scanner problems early.
+Daniel: Agreed, the pilot approach makes sense. We approved the pilot scope this morning with our store managers.
+Lena: I will audit all barcode scanners across the four stores by Friday and send Maya the list of devices that need replacing.
+Maya: Perfect. We also agreed that Northwind will provide two training sessions for store staff, one in person in Leeds and one online for the other stores.
+Daniel: Training is important. Our staff have never used a system like this, so please keep the sessions practical with real stock examples.
+Maya: Action: Maya will send the training schedule and the data migration checklist to Daniel by Thursday.
+Daniel: Our product catalogue has about eight thousand items. Some product names are duplicated, so the migration will need a cleanup step first.
+Lena: I will clean up the duplicated product names in the catalogue by next Wednesday.
+Maya: The go-live date we discussed is 1 September. We confirmed that date works if the pilot finishes by mid-July.
+Daniel: One open question — who pays for replacement scanners if the 2019 devices fail the audit? Is that covered in our contract, or is it an extra cost for us?
+Maya: That is still to be decided. I will check the contract wording and confirm with our finance team.
+Lena: Also, how will stock updates sync when a store loses internet? Do we need an offline mode for the tills?
+Maya: Good point, that is an open question too. I will ask our engineering team and get back to you by Monday.
+Daniel: TODO: Daniel will confirm the final list of staff attending the Leeds training session by Friday.
